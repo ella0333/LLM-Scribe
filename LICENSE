@@ -1,0 +1,85 @@
+LLM SCRIBE SOFTWARE LICENSE AGREEMENT
+PATENT PENDING
+
+Version 1.0
+Effective Date: September 23rd, 2025
+
+IMPORTANT: READ CAREFULLY BEFORE INSTALLING OR USING THIS SOFTWARE
+
+This End User License Agreement ("Agreement") is a legal agreement between you (either an individual or a single entity) and Kryptive ("Licensor") for the LLM Scribe software product, which includes computer software and may include associated media, printed materials, and online or electronic documentation ("Software").
+
+BY INSTALLING, COPYING, OR OTHERWISE USING THE SOFTWARE, YOU AGREE TO BE BOUND BY THE TERMS OF THIS AGREEMENT. IF YOU DO NOT AGREE TO THE TERMS OF THIS AGREEMENT, DO NOT INSTALL OR USE THE SOFTWARE.
+
+This Software is provided free of charge for personal and commercial use, subject to the restrictions below.
+
+COMMERCIAL LICENSING OPPORTUNITIES
+For web integration, enterprise licensing, or custom arrangements beyond the scope of this free license, please contact: Gabriella@Kryptive.com
+
+GRANT OF LICENSE
+Subject to the terms and conditions of this Agreement, Licensor grants you a non-exclusive, non-transferable license to use the Software as follows:
+
+a) Personal and Commercial Use: You may use the Software for both personal and commercial purposes.
+
+b) Dataset Rights: You retain full commercial rights to all datasets and outputs you create using the Software. All content you generate is your intellectual property.
+
+PERMITTED USES
+You MAY:
+a) Install and use the Software on your personal or company computers
+b) Use the Software to create datasets for any purpose, including commercial
+c) Use your created datasets without restriction or additional licensing
+
+For integration into websites, web services, or SaaS platforms, please contact Gabriella@Kryptive.com for commercial licensing terms.
+
+RESTRICTIONS
+You may NOT:
+a) Modify, reverse engineer, decompile, or disassemble the Software
+b) Redistribute, sell, rent, lease, or sublicense the Software
+c) Remove or alter any proprietary notices or labels on the Software
+d) Integrate, embed, or incorporate the Software or its methods into websites, web applications, SaaS platforms, or online services without obtaining a separate commercial license
+e) Use the Software to create derivative works or competing products
+
+INTELLECTUAL PROPERTY
+a) The Software is protected by copyright laws and international copyright treaties, as well as other intellectual property laws and treaties.
+b) The Software contains methods and processes for which a patent is pending, titled: "Interactive System and Method for Manual Creation and Automated Multi-Format Export of Datasets for Large Language Model Fine-Tuning" (Inventor: Amber Gabriella Baris).
+c) The Software is distributed by Kryptive under license from the patent holder.
+d) This license does not grant you any rights to patents, copyrights, trade secrets, trade names, trademarks, or any other rights in respect to the Software, except as expressly stated herein.
+e) Third-Party Libraries: The Software utilizes certain third-party libraries for functionalities such as token counting. These libraries are governed by their own respective licenses:
+i) Tiktoken: Governed by the MIT License.
+ii) Hugging Face transformers: Governed by the Apache License 2.0. This library is used to access various tokenizers, including those for many open-source models.
+iii) Mistral AI Tokenizers: When using Mistral tokenizers, they are typically accessed via the transformers library and are generally available under permissive licenses such as Apache 2.0.
+Your use of these third-party libraries is subject to their respective license terms. While your LLM Scribe license grants you full commercial rights to the datasets you create, please be aware that these underlying libraries are governed by their own respective licenses. Licensor encourages you to consult their documentation for full details if needed.
+
+DATASETS AND OUTPUT
+a) You own all rights to datasets you create using the Software.
+b) You may use your created datasets for any purpose, including commercial purposes.
+c) The Licensor claims no ownership or rights to your created content.
+
+SUPPORT
+For support, bug reports, or feature requests, contact: Gabriella@Kryptive.com
+Support is provided on a best-effort basis and is not guaranteed.
+
+DISCLAIMER OF WARRANTY
+THE SOFTWARE IS PROVIDED "AS IS" WITHOUT WARRANTY OF ANY KIND, EITHER EXPRESS OR IMPLIED, INCLUDING, BUT NOT LIMITED TO, THE IMPLIED WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE, AND NONINFRINGEMENT. THE ENTIRE RISK AS TO THE QUALITY AND PERFORMANCE OF THE SOFTWARE IS WITH YOU.
+
+LIMITATION OF LIABILITY
+IN NO EVENT SHALL THE LICENSOR BE LIABLE FOR ANY SPECIAL, INCIDENTAL, INDIRECT, OR CONSEQUENTIAL DAMAGES WHATSOEVER (INCLUDING, WITHOUT LIMITATION, DAMAGES FOR LOSS OF BUSINESS PROFITS, BUSINESS INTERRUPTION, LOSS OF BUSINESS INFORMATION, OR ANY OTHER PECUNIARY LOSS) ARISING OUT OF THE USE OF OR INABILITY TO USE THE SOFTWARE, EVEN IF THE LICENSOR HAS BEEN ADVISED OF THE POSSIBILITY OF SUCH DAMAGES.
+
+ENTERPRISE LICENSING
+Custom enterprise licensing arrangements are available. For enterprise licensing inquiries, please contact Gabriella@Kryptive.com
+
+TERMINATION
+This Agreement is effective until terminated. Your rights under this Agreement will terminate automatically without notice from the Licensor if you fail to comply with any term(s) of this Agreement. Upon termination, you shall cease all use of the Software and destroy all copies of the Software.
+
+GOVERNING LAW
+This Agreement shall be governed by the laws of the State of New York, without regard to its conflict of law provisions.
+
+ENTIRE AGREEMENT
+This Agreement constitutes the entire agreement between you and the Licensor relating to the Software and supersedes all prior or contemporaneous understandings regarding such subject matter.
+
+ACKNOWLEDGMENT
+BY INSTALLING OR USING THE SOFTWARE, YOU ACKNOWLEDGE THAT YOU HAVE READ THIS AGREEMENT, UNDERSTAND IT, AND AGREE TO BE BOUND BY ITS TERMS AND CONDITIONS.
+
+Copyright © 2025 Kryptive. All rights reserved.
+Patent Pending ("Interactive System and Method for Manual Creation and Automated Multi-Format Export of Datasets for Large Language Model Fine-Tuning").
+
+For inquiries: Gabriella@Kryptive.com
