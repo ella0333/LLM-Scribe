@@ -6,7 +6,7 @@ LLM Scribe is your professional toolkit for creating high-quality conversational
 
 No more struggling with JSON syntax or format specifications - LLM Scribe handles all the technical details while you focus on creating valuable content.
 
-**[📷 Video Demo](https://www.youtube.com/watch?v=1mcYsDrXHAA&t=6s)**
+**[📷 Video Demo](https://www.youtube.com/watch?v=1mcYsDrXHAA&t=6s](https://drive.google.com/file/d/1C6yhb4l11Sk0UXS1C5duwTDqx1D1f5wr/view?usp=sharing)**
 
 ## ✨ Key Features
 
@@ -74,15 +74,12 @@ No more struggling with JSON syntax or format specifications - LLM Scribe handle
 
 ## 🔒 License
 
-This software includes a commercial license that grants you full commercial rights to all datasets and outputs you create. The underlying system and methodology are patent pending. For licensing inquiries regarding technology integration, please contact us.
+This software includes a commercial license that grants you full commercial rights to all datasets and outputs you create. 
 
-## ☕ About the Developer
+## The Developer
 
-Created with ❤️ by [Gabriella Baris](http://www.gabriellabaris.com/) - Check out my portfolio for more projects and tools!
-
-If LLM Scribe has been helpful for your projects, consider buying me a coffee! Your support helps keep this project alive and enables continued development of new features.
-
-[![Ko-fi](https://ko-fi.com/img/githubbutton_sm.svg)](https://ko-fi.com/gabriellabaris)
+Created with ❤️ by Gabriella Baris - Check out my [portfolio](http://www.gabriellabaris.com/) for more projects and tools!
+And check out my current AI safety project [elif else](https://elifelse.com/)
 
 ## 📚 Support & Contact
 
@@ -92,11 +89,8 @@ If you have any issues, find bugs, or need assistance, please message **Gabriell
 - Additional format requests
 - Tokenizer library additions
 
-### Patent & Technology Licensing
-Interested in integrating this technology into your own products? Contact us for licensing the underlying system and methodology.
-
 ---
 
-**Version 1.0 | Patent Pending**
+**Version 1.1**
 
 *Note on Tokenizer Libraries: LLM Scribe utilizes open-source libraries (tiktoken, Hugging Face transformers, Mistral AI Tokenizers) for token counting functionalities, each governed by their respective licenses.*
