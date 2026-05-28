@@ -6,7 +6,7 @@ LLM Scribe is your professional toolkit for creating high-quality conversational
 
 No more struggling with JSON syntax or format specifications - LLM Scribe handles all the technical details while you focus on creating valuable content.
 
-**[📷 Video Demo](https://www.youtube.com/watch?v=1mcYsDrXHAA&t=6s](https://drive.google.com/file/d/1C6yhb4l11Sk0UXS1C5duwTDqx1D1f5wr/view?usp=sharing)**
+**[📷 Video Demo](https://drive.google.com/file/d/1C6yhb4l11Sk0UXS1C5duwTDqx1D1f5wr/view?usp=sharing)**
 
 ## ✨ Key Features
 
@@ -79,13 +79,15 @@ This software includes a commercial license that grants you full commercial righ
 ## The Developer
 
 Created with ❤️ by Gabriella Baris - Check out my [portfolio](http://www.gabriellabaris.com/) for more projects and tools!
-And check out my current AI safety project [elif else](https://elifelse.com/)
 
-## 📚 Support & Contact
+Check out my current AI safety project [elif else](https://elifelse.com/)
 
-If you have any issues, find bugs, or need assistance, please message **Gabriella@Kryptive.com** for:
+## 📚 Support 
+
+If you have any issues, find bugs, or need assistance, please [open a GitHub issue](https://github.com/ella0333/Local-LLM-Discord-Bot/issues):
 - Technical support
 - Bug reports
+- General questions
 - Additional format requests
 - Tokenizer library additions
 
