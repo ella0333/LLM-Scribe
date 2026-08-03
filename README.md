@@ -84,7 +84,7 @@ Check out my current AI safety project [elif else](https://elifelse.com/)
 
 ## 📚 Support 
 
-If you have any issues, find bugs, or need assistance, please [open a GitHub issue](https://github.com/ella0333/Local-LLM-Discord-Bot/issues):
+If you have any issues, find bugs, or need assistance, please [open a GitHub issue](https://github.com/ella0333/LLM-Scribe/issues):
 - Technical support
 - Bug reports
 - General questions
